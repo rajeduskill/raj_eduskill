@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Raj EduSkill — Digital Growth Partner</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg1:#0f2027; --bg2:#203a43; --bg3:#2c5364;
+    --border: rgba(255,255,255,.2);
+    --primary:#00e5ff; --accent:#7cffcb;
+    --text:#eaf4ff; --muted:#b6c2d9;
+    --glow: 0 0 24px rgba(124,255,203,.45), 0 0 48px rgba(0,229,255,.35);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; font-family:Inter,system-ui;
+    background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));
+    color:var(--text); display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+
+  .wrap{ width:100%; max-width:1100px; }
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.02));
+    backdrop-filter: blur(14px);
+    border:1px solid var(--border); border-radius:20px; padding:24px;
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+    transform-style: preserve-3d; transition: transform .15s ease;
+  }
+
+  .brand{
+    font-weight:900; font-size:clamp(2rem,3.2vw,2.6rem);
+    letter-spacing:.6px;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    text-shadow: var(--glow);
+    display:inline-block; animation: logoIntro .9s ease both;
+  }
+  .tagline{ color:var(--muted); margin:8px 0 14px; }
+
+  .cta{
+    display:inline-block; padding:12px 18px; border-radius:12px;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    color:#001018; font-weight:800; text-decoration:none;
+    box-shadow:0 10px 25px rgba(0,229,255,.35); transition:.2s;
+  }
+  .cta:hover{ transform: translateY(-3px) scale(1.03); }
+
+  .profile-card{
+    margin:18px 0 10px;
+    background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.02));
+    border:1px solid var(--border); border-radius:20px; padding:16px;
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+    display:grid; grid-template-columns: 120px 1fr; gap:14px; align-items:center;
+  }
+  .avatar{
+    width:120px; height:120px; border-radius:50%; object-fit:cover;
+    border:6px solid rgba(255,255,255,.35);
+    box-shadow:0 18px 40px rgba(0,0,0,.45);
+    opacity:0; animation: fadeInHold 1.2s ease forwards .2s;
+  }
+  .name{ font-weight:800; letter-spacing:.4px; }
+  .role{ color:var(--muted); font-size:.95rem; }
+
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:10px; }
+  .panel{
+    background:rgba(255,255,255,.06); border:1px solid var(--border);
+    border-radius:16px; padding:16px; box-shadow:0 10px 24px rgba(0,0,0,.25);
+  }
+
+  .packages{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:8px; }
+  .pkg{
+    background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.02));
+    border:1px solid var(--border); border-radius:16px; padding:14px;
+    box-shadow:0 12px 28px rgba(0,0,0,.35); transition:.2s;
+  }
+  .pkg:hover{ transform: translateY(-6px) scale(1.02); }
+  .price{ color:var(--accent); font-weight:800; margin-top:6px; }
+
+  .footer{
+    margin-top:16px; padding-top:12px; border-top:1px dashed rgba(255,255,255,.2);
+    display:flex; flex-direction:column; gap:10px; align-items:center;
+  }
+  .socials{ display:flex; gap:14px; }
+  .socials a{
+    width:44px; height:44px; border-radius:12px; display:grid; place-items:center;
+    background:rgba(255,255,255,.08); border:1px solid var(--border);
+    box-shadow:0 8px 18px rgba(0,0,0,.35); transition:.2s;
+  }
+  .socials a:hover{ transform: translateY(-4px) scale(1.05); }
+  .socials img{ width:22px; height:22px; }
+
+  @keyframes fadeInHold{ from{opacity:0; transform:translateY(12px) scale(.98)} to{opacity:1; transform:none} }
+  @keyframes logoIntro{ from{opacity:0; transform:translateY(12px) scale(.95)} to{opacity:1; transform:none} }
+
+  @media(max-width:900px){
+    .packages{ grid-template-columns:1fr; }
+    .grid{ grid-template-columns:1fr; }
+    .avatar{ width:96px; height:96px; }
+  }
+</style>
+</head>
+<body>
+
+<main class="card" id="tiltCard">
+
+  <section class="hero">
+    <div class="brand">Raj EduSkill</div>
+    <p class="tagline">Video Editor • Graphic Designer • Social Media Manager (3+ Years)</p>
+    <a class="cta" href="https://wa.me/917004092889" target="_blank">Chat on WhatsApp</a>
+  </section>
+
+  <!-- Profile moved above Skills -->
+  <section class="profile-card">
+    <img class="avatar" src="profile.jpg" alt="Raj EduSkill Profile">
+    <div>
+      <div class="name">Raj EduSkill</div>
+      <div class="role">Creator • Editor • Marketer</div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2>Skills</h2>
+      <ul>
+        <li>Graphic Designing (Canva)</li>
+        <li>Video Editing (CapCut, DaVinci)</li>
+        <li>Social Media Marketing</li>
+        <li>Ads Campaign Management</li>
+        <li>Content Ideas & Script Writing</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h2>Services & Packages</h2>
+      <div class="packages">
+        <div class="pkg"><strong>Graphic Designing</strong><div class="price">Starting ₹199</div></div>
+        <div class="pkg"><strong>Social Media Basic</strong><div class="price">₹3,000–₹5,000</div></div>
+        <div class="pkg"><strong>Social Media Growth</strong><div class="price">₹5,000–₹8,000</div></div>
+        <div class="pkg"><strong>Social Media Premium</strong><div class="price">₹10,000–₹15,000</div></div>
+        <div class="pkg"><strong>Content & Script</strong><div class="price">₹999–₹2,999</div></div>
+        <div class="pkg"><strong>AI Model Videos</strong><div class="price">Starting ₹999</div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="socials">
+      <a href="https://www.instagram.com/raj_eduskill?igsh=cnRmZTYwNDlmbzN5" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61580136999853" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+      </a>
+      <a href="https://youtube.com/@rajeduskills?si=15sM_zOrADd7Q5J8" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube">
+      </a>
+    </div>
+    <small>© 2026 • Raj EduSkill • Your Business, Elevated</small>
+  </footer>
+
+</main>
+
+<script>
+  // 3D tilt on mouse move
+  const card = document.getElementById('tiltCard');
+  card.addEventListener('mousemove', (e) => {
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left - rect.width/2;
+    const y = e.clientY - rect.top - rect.height/2;
+    const rx = (-y / rect.height) * 6;
+    const ry = (x / rect.width) * 6;
+    card.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+  });
+</script>
+
+</body>
+</html>
